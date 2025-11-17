@@ -1,0 +1,63 @@
+2025-11-17 17:02:46 - INFO - Database connected
+2025-11-17 17:02:46 - INFO - Audit log created: ID 1
+2025-11-17 17:02:46 - ERROR - Error reading CSV: [Errno 2] No such file or directory: 'E:\\data engineering\\etl_pipeline\\data\\source_data.csv'
+2025-11-17 17:02:46 - INFO - Audit log updated: Status=FAILED
+2025-11-17 17:02:46 - ERROR - ETL Pipeline failed: [Errno 2] No such file or directory: 'E:\\data engineering\\etl_pipeline\\data\\source_data.csv'
+
+2025-11-17 17:02:46 - INFO - Database disconnected
+2025-11-17 17:04:34 - INFO - Database connected
+2025-11-17 17:04:34 - INFO - Audit log created: ID 1
+2025-11-17 17:04:34 - INFO - Read 5 records from E:\data engineering\etl_pipeline\data\source_data.csv
+2025-11-17 17:04:34 - INFO - 
+============================================================
+2025-11-17 17:04:34 - INFO - INCREMENTAL LOAD PROCESSING
+2025-11-17 17:04:34 - INFO - ============================================================
+2025-11-17 17:04:34 - INFO - [1/5] INSERT: john.doe@example.com
+2025-11-17 17:04:34 - INFO - [2/5] INSERT: jane.smith@example.com
+2025-11-17 17:04:34 - INFO - [3/5] INSERT: bob.johnson@example.com
+2025-11-17 17:04:34 - INFO - [4/5] INSERT: alice.brown@example.com
+2025-11-17 17:04:34 - INFO - [5/5] INSERT: charlie.wilson@example.com
+2025-11-17 17:04:34 - INFO - ============================================================
+
+2025-11-17 17:04:34 - INFO - Audit log updated: Status=SUCCESS
+2025-11-17 17:04:34 - INFO - ETL Pipeline completed successfully
+
+2025-11-17 17:04:34 - INFO - Database disconnected
+2025-11-17 17:04:35 - INFO - Database connected
+2025-11-17 17:04:35 - INFO - Database connected
+2025-11-17 17:04:35 - INFO - Audit log created: ID 2
+2025-11-17 17:04:35 - INFO - Audit log created: ID 2
+2025-11-17 17:04:35 - INFO - Read 7 records from E:\data engineering\etl_pipeline\data\source_data.csv
+2025-11-17 17:04:35 - INFO - Read 7 records from E:\data engineering\etl_pipeline\data\source_data.csv
+2025-11-17 17:04:35 - INFO - 
+============================================================
+2025-11-17 17:04:35 - INFO - 
+============================================================
+2025-11-17 17:04:35 - INFO - INCREMENTAL LOAD PROCESSING
+2025-11-17 17:04:35 - INFO - INCREMENTAL LOAD PROCESSING
+2025-11-17 17:04:35 - INFO - ============================================================
+2025-11-17 17:04:35 - INFO - ============================================================
+2025-11-17 17:04:35 - INFO - [1/7] UPDATE: john.doe@example.com
+2025-11-17 17:04:35 - INFO - [1/7] UPDATE: john.doe@example.com
+2025-11-17 17:04:35 - INFO - [3/7] UPDATE: bob.johnson@example.com
+2025-11-17 17:04:35 - INFO - [3/7] UPDATE: bob.johnson@example.com
+2025-11-17 17:04:35 - INFO - [6/7] INSERT: diana.prince@example.com
+2025-11-17 17:04:35 - INFO - [6/7] INSERT: diana.prince@example.com
+2025-11-17 17:04:35 - INFO - [7/7] INSERT: edward.norton@example.com
+2025-11-17 17:04:35 - INFO - [7/7] INSERT: edward.norton@example.com
+2025-11-17 17:04:35 - INFO - ============================================================
+
+2025-11-17 17:04:35 - INFO - ============================================================
+
+2025-11-17 17:04:35 - INFO - Audit log updated: Status=SUCCESS
+2025-11-17 17:04:35 - INFO - Audit log updated: Status=SUCCESS
+2025-11-17 17:04:35 - INFO - ETL Pipeline completed successfully
+
+2025-11-17 17:04:35 - INFO - ETL Pipeline completed successfully
+
+2025-11-17 17:04:35 - INFO - Database disconnected
+2025-11-17 17:04:35 - INFO - Database disconnected
+2025-11-17 17:04:35 - INFO - Database connected
+2025-11-17 17:04:35 - INFO - Database connected
+2025-11-17 17:04:35 - INFO - Database disconnected
+2025-11-17 17:04:35 - INFO - Database disconnected

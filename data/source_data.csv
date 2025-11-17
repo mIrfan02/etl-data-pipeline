@@ -1,0 +1,8 @@
+customer_id,customer_name,email,phone,city,salary
+1,John Doe Sr.,john.doe@example.com,555-0001,New York,80000
+2,Jane Smith,jane.smith@example.com,555-0002,Los Angeles,85000
+3,Bob Johnson,bob.johnson@example.com,555-0003,Chicago,70000
+4,Alice Brown,alice.brown@example.com,555-0004,Houston,95000
+5,Charlie Wilson,charlie.wilson@example.com,555-0005,Phoenix,70000
+6,Diana Prince,diana.prince@example.com,555-0006,Seattle,92000
+7,Edward Norton,edward.norton@example.com,555-0007,Boston,88000
